@@ -1,0 +1,11 @@
+{
+  "name": "Openmausbot Cursor Integration",
+  "install": "bash scripts/install.sh",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "source .venv/bin/activate && python -m openmausbot web"
+    }
+  ],
+  "ports": [8000]
+}
