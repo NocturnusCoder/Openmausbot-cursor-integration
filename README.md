@@ -238,6 +238,14 @@ chat or cloud features. See the [Ubuntu Desktop guide](docs/linux-desktop.md) an
 tracking issues [#29](https://github.com/milind-soni/OpenMausBot/issues/29) and
 [#79](https://github.com/milind-soni/OpenMausBot/issues/79) / [#109](https://github.com/milind-soni/OpenMausBot/issues/109) / [#113](https://github.com/milind-soni/OpenMausBot/issues/113).
 
+### Phone companions
+
+The computer keeps running the bots. [iOS](ios/README.md) and [Android](android/README.md) apps are
+thin clients of the same companion sidecar: pair over QR or a LAN/Tailscale address, watch the
+roster, send the next message, and answer approvals. See [iOS architecture](docs/ios-companion.md)
+and [Android architecture](docs/android-companion.md).
+
+
 The Linux packager downloads only the tag-pinned upstream archive during the build, verifies its size, SHA-256,
 complete member allowlist, and inner executable hashes, then packages only the CLI and cursor-theme sidecar. The
 installed app never downloads or self-updates native automation code. Cua's MIT notice, Inter's SIL OFL, a generated
