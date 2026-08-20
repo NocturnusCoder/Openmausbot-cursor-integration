@@ -1,0 +1,1 @@
+# Openmausbot-cursor-integration
