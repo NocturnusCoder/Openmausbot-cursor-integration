@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0E0E12</color>
+    <style name="Theme.OpenMausCompanion" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#0E0E12</item>
+        <item name="android:windowBackground">#0E0E12</item>
+        <item name="android:colorPrimary">#E78531</item>
+    </style>
+</resources>
